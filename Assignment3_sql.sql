@@ -184,6 +184,8 @@ FROM order_history
 WHERE order_date-previous_order_date>90
 ORDER BY days_gap DESC;
 
+--Row Count:152
+
 
 --8. Show **revenue per quarter** and the **change vs the previous quarter**.
 -- Q8. Revenue per quarter and change vs previous quarter
